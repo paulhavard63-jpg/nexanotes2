@@ -35,3 +35,4 @@ python wsgi.py                   # http://localhost:5000/health
 - `infra/` : Terraform (AWS) · `k8s/` : manifests Kubernetes
 - `rules/` : règles Semgrep maison
 - `RAPPORT.md` : votre rapport, à compléter chaque jour
+a
