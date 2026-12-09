@@ -20,3 +20,21 @@
 - [Etape 4 - Durcir le Deployment Kubernetes](#etape-4-durcir-le-deployment-kubernetes)
 - [Etape 5 - Écarter ce qui ne s'applique pas](#etape-5-écarter-ce-qui-ne-s'applique-pas)
 - [Etape 6 - Rendre iac obligatoire](#etape-6-rendre-iac-obligatoire)
+
+<h2 align="center"><u>Etape 1 - Checkov en local</u></h2>
+
+<div style="page-break-after: always;">
+ <p>Voici le résultat des analyses effectuées avec Checkov en local :
+ <img src="Etape 1.png" alt="sca" width="600">
+ <p>Note : Ceci n'est qu'une partie du résultat</p>
+ <p>La commande "checkov -d infra/ --compact" a provoqué 12 contrôles en échec tandis que la commande "checkov -d k8s/ --framework kubernetes --compact" a provoqué 10 contrôles en échec</p>
+</div>
+
+<h2 align="center"><u>Etape 2 - Job iac</u></h2>
+
+<div style="page-break-after: always;">
+    <p>Voici le nouveau job iac ajouté dans mon fichier ci.yml :</p>
+    <img src="Etape 2 - CE1.png" alt="sca" width="600">
+    <p>Ensuite, j'ai push de nouveau l'ensemble des fichiers vers le repo Github afin d'activer ce nouveau job :</p>
+
+</div>
