@@ -36,5 +36,12 @@
     <p>Voici le nouveau job iac ajouté dans mon fichier ci.yml :</p>
     <img src="Etape 2 - CE1.png" alt="sca" width="600">
     <p>Ensuite, j'ai push de nouveau l'ensemble des fichiers vers le repo Github afin d'activer ce nouveau job :</p>
-
+    <img src="Etape 2 - CE2.png" alt="sca" width="600">
+    <p>Comme attendu, le nouveau job a échoué.</p>
 </div>
+
+<h2 align="center"><u>Etape 3 - Job iac</u></h2>
+
+<div style="page-break-after: always;">
+    <p>Voici le fichier Terraform corigé</p>
+    <img src="Etape 3.png" alt="sca" width="600">
