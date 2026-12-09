@@ -1,4 +1,4 @@
 # nexanotes CVE à ignorer lors de l'analyse Trivy :
 CVE-2024-34069
 
-#Exception demandée par l'étape 7 du TP3
+# Exception demandée par l'étape 7 du TP3
