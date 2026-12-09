@@ -79,3 +79,17 @@ jobs:
           ignore-unfixed: true
           exit-code: "1"
           trivyignores: .trivyignore
+
+  iac:
+    name: Infrastructure as Code Scan
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout du dépôt
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Installation de Checkov
+        run: pip install checkov
+
+      - name: Analyse Terraform et Kubernetes
+        run: checkov -d app/infra/ -d app/k8s/ --compact
